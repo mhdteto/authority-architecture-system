@@ -1,0 +1,13 @@
+run_id,study_id,assistant,repeat,submitted_utc,prompt_language,login,mode,interface,exact_model,location,answer_sha256
+wiki-chatgpt-1,wiki,ChatGPT,1,2026-11-30T22:02:39.014Z,fr,signed_out,default,web,unknown,unknown,320e82f6780d9bd89c7845ceddda68587c6181faf61e17f69e6d2629cf65c1d2
+wiki-chatgpt-2,wiki,ChatGPT,2,2026-11-30T22:03:29.079Z,fr,signed_out,default,web,unknown,unknown,097859bf9229a8155504b790f412b0ec1d8735612b54df2b52b41991add9b5e5
+wiki-gemini-1,wiki,Gemini,1,2026-11-30T22:02:17.625Z,fr,signed_in,default,web,unknown,unknown,567ce791a73af613757c76018e09ef5fa70489457d3186399d9a9a9647366175
+wiki-gemini-2,wiki,Gemini,2,2026-11-30T22:03:24.916Z,fr,signed_in,default,web,unknown,unknown,90cbcf52db7868c3ca710c23a9d6fde6c19e74d327c7b41735386f4feaf6486a
+wiki-perplexity-1,wiki,Perplexity,1,2026-11-30T22:02:17.853Z,fr,signed_in,Search,web,unknown,unknown,c6a53dcba7b56540e6bb38a881f441eb7c017e21176a154608552257d84ec900
+wiki-perplexity-2,wiki,Perplexity,2,2026-11-30T22:03:25.111Z,fr,signed_in,Search,web,unknown,unknown,dc514d4cd7184c6fe2b19547a378628294109d6fd04574ed9cb059338e49098c
+executive-chatgpt-1,executive,ChatGPT,1,2026-11-30T22:12:49.929Z,fr,signed_out,default,web,unknown,unknown,37a902ec1c2b263f136b8f4f0753d3d66a9d43607f0bd3dc9d7e8d0c289af709
+executive-chatgpt-2,executive,ChatGPT,2,2026-11-30T22:13:47.029Z,fr,signed_out,default,web,unknown,unknown,83cc1cbcebfb1e9a24591a9fcc1447f2a14fa2ec61a1f3d9c1ed6c9ba0e2e1a4
+executive-gemini-1,executive,Gemini,1,2026-11-30T22:12:43.609Z,fr,signed_in,default,web,unknown,unknown,ddb38ffef440e9dabb96733ad0c622fe99ede5cdc1e95419718281a1fd0077f8
+executive-gemini-2,executive,Gemini,2,2026-11-30T22:13:32.772Z,fr,signed_in,default,web,unknown,unknown,02193d7be873c09d9e19820014717c61886ed974716f887a78f7ac343157e59c
+executive-perplexity-1,executive,Perplexity,1,2026-11-30T22:13:07.107Z,fr,signed_in,Search,web,unknown,unknown,8db1bdf79697f6da0c1ab4085952522b10d8850215362615f84067636d0f8dd7
+executive-perplexity-2,executive,Perplexity,2,2026-11-30T22:13:32.973Z,fr,signed_in,Search,web,unknown,unknown,9bd7eb3b11c3409beea015fe4c8ca4c00995ac368419ea4c04044fde667724db
