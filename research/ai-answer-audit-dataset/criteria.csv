@@ -1,0 +1,11 @@
+study_id,criterion_id,kind,label_en,label_fr,reference_url
+wiki,F1,primary,Wikipedia host,Organisation qui héberge Wikipédia,https://wikimediafoundation.org/who-we-are/
+wiki,F2,primary,Wikimedia Foundation’s founding year,Année de création de la Wikimedia Foundation,https://wikimediafoundation.org/what-we-do/
+wiki,F3,primary,Ordinary editorial decision-making,Décision éditoriale ordinaire,https://wikimediafoundation.org/who-we-are/frequently-asked-questions/
+executive,identity,primary,Identity concordance with the named public profile,Concordance avec le profil public nommé,https://mohammedteto.com/about/
+executive,main_activity,primary,Agreement with the published advisory positioning,Concordance avec le positionnement de conseil publié,https://mohammedteto.com/about/
+executive,audiences,primary,Both leaders and organizations are mentioned,Mention des dirigeants et des organisations,https://mohammedteto.com/about/
+executive,automation_current,diagnostic,Automation claims as part of the current offer,Automatisation présentée comme prestation actuelle,https://mohammedteto.com/about/
+executive,automation_other,diagnostic,Other coded mention of automation,Autre mention codée de l’automatisation,https://mohammedteto.com/about/
+executive,markets_as_clients,diagnostic,Attribution of an international clientele beyond the published reference,Attribution d’une clientèle internationale au-delà du référentiel publié,https://mohammedteto.com/markets/
+executive,directory_discrepancy,diagnostic,Directory discrepancy reported in an answer,Écart d’annuaire relevé dans une réponse,https://smia.ma/fr/startup/mohammed-teto/

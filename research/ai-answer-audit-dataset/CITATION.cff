@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reuse these observations, please cite this dataset."
+title: "AI answer audit dataset: factual accuracy and executive reputation"
+type: dataset
+authors:
+  - family-names: Teto
+    given-names: Mohammed
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/mhdteto/authority-architecture-system"
+url: "https://mohammedteto.com/research/"
+keywords:
+  - AI answer evaluation
+  - factual accuracy
+  - executive reputation
+  - source verification
